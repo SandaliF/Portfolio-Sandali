@@ -57,10 +57,10 @@ export default function Footer() {
         </div>
 
         {/* Additional Info */}
-        <div className="mt-6 text-center text-sm text-gray-500 dark:text-gray-500">
+        {/* <div className="mt-6 text-center text-sm text-gray-500 dark:text-gray-500">
           <p>{personalInfo.university}</p>
           <p className="mt-1">{personalInfo.department}</p>
-        </div>
+        </div> */}
       </div>
     </footer>
   )

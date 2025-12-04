@@ -4,7 +4,7 @@ import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { skills } from '@/data/portfolioData'
 
-const categories = ['All', 'Frontend', 'Backend', 'Language', 'Database', 'Tools']
+const categories = ['All', 'Frontend', 'Backend', 'Language', 'Database', 'Tools', 'Automation']
 
 export default function Skills() {
   const [selectedCategory, setSelectedCategory] = useState('All')

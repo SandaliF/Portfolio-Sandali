@@ -28,8 +28,16 @@ export default function Projects() {
               whileHover={{ y: -5 }}
               className="bg-white dark:bg-gray-800 rounded-xl shadow-lg hover:shadow-2xl transition-shadow overflow-hidden group"
             >
-              {/* Project Image */}
-              <div className="relative h-48 bg-gradient-to-br from-primary-400 to-primary-600 overflow-hidden">
+            {/* Project Image */}
+            <div className="relative h-48 overflow-hidden bg-gradient-to-br from-primary-400 to-primary-600">
+              {project.image ? (
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  loading={index === 0 ? 'eager' : 'lazy'}
+                />
+              ) : (
                 <div className="absolute inset-0 flex items-center justify-center text-white">
                   <div className="text-center p-4">
                     <div className="text-4xl mb-2">📁</div>
@@ -37,6 +45,7 @@ export default function Projects() {
                     <p className="text-xs opacity-70 mt-1">Add image to /public/images/</p>
                   </div>
                 </div>
+              )}
                 {/* Overlay on hover */}
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center space-x-4">
                   {project.githubUrl && (
@@ -73,7 +82,12 @@ export default function Projects() {
                 <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">
                   {project.title}
                 </h3>
-                <p className="text-gray-600 dark:text-gray-400 mb-4 line-clamp-3">
+                {project.period && (
+                  <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
+                    {project.period}
+                  </p>
+                )}
+                <p className="text-gray-600 dark:text-gray-400 mb-4">
                   {project.description}
                 </p>
 

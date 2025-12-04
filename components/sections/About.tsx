@@ -30,7 +30,7 @@ export default function About() {
               <div className="absolute inset-0 bg-gradient-to-br from-primary-400 to-primary-600 rounded-2xl shadow-2xl transform rotate-3"></div>
               <div className="absolute inset-0 bg-gray-200 dark:bg-gray-700 rounded-2xl shadow-xl flex items-center justify-center">
                 <div className="text-center p-8">
-                  <div className="w-32 h-32 mx-auto mb-4 bg-primary-500 rounded-full flex items-center justify-center text-white text-4xl font-bold">
+                  {/* <div className="w-32 h-32 mx-auto mb-4 bg-primary-500 rounded-full flex items-center justify-center text-white text-4xl font-bold">
                     {personalInfo.name.split(' ').map(n => n[0]).join('')}
                   </div>
                   <p className="text-gray-500 dark:text-gray-400 text-sm">
@@ -38,7 +38,13 @@ export default function About() {
                   </p>
                   <p className="text-gray-400 dark:text-gray-500 text-xs mt-2">
                     Recommended: 400x400px or larger
-                  </p>
+                  </p> */}
+                  <img
+                    src="/images/profile.jpg"
+                    alt={personalInfo.name}
+                    className="w-80 h-100 mx-auto mb-4 rounded-full object-cover"
+                  />
+
                 </div>
               </div>
             </div>

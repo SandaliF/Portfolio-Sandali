@@ -8,7 +8,7 @@ import ThemeToggle from './ThemeToggle'
 
 const navItems = [
   { name: 'Home', href: '#home' },
-  { name: 'About', href: '#about' },
+  { name: 'About Me', href: '#about' },
   { name: 'Skills', href: '#skills' },
   { name: 'Projects', href: '#projects' },
   { name: 'Experience', href: '#experience' },
@@ -51,7 +51,7 @@ export default function Navbar() {
           <motion.div
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="text-xl md:text-2xl font-bold gradient-text cursor-pointer"
+            className="text-xl md:text-2xl font-bold gradient-text cursor-pointer -ml-1"
             onClick={() => handleNavClick('#home')}
           >
             SF

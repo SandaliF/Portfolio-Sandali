@@ -88,46 +88,7 @@ portfolio-website/
 
 ## ✏️ Customization Guide
 
-### 1. Personal Information
 
-Edit `data/portfolioData.ts` to update your personal information:
-
-```typescript
-export const personalInfo = {
-  name: 'Your Name',
-  title: 'Your Title',
-  email: 'your.email@example.com',
-  github: 'https://github.com/yourusername',
-  linkedin: 'https://linkedin.com/in/yourusername',
-  location: 'Your Location',
-  university: 'Your University',
-  department: 'Your Department',
-  about: `Your about text here...`,
-}
-```
-
-### 2. Skills
-
-Update the skills array in `data/portfolioData.ts`:
-
-```typescript
-export const skills = [
-  {
-    name: 'React',
-    icon: FaReact,  // Import from react-icons
-    category: 'Frontend',
-    color: 'text-blue-500',
-  },
-  // Add more skills...
-]
-```
-
-**Available icon libraries:**
-- `react-icons/fa` - Font Awesome
-- `react-icons/si` - Simple Icons
-- `react-icons/tb` - Tabler Icons
-- `react-icons/md` - Material Design
-- And more from [React Icons](https://react-icons.github.io/react-icons/)
 
 ### 3. Projects
 
