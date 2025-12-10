@@ -97,7 +97,7 @@ export default function Hero() {
               className="mb-4"
             >
               <span className="text-primary-600 dark:text-primary-400 font-semibold text-2xl">
-                👋 Hello, I'm
+                👋 Hello, I&apos;m Sandali
               </span>
             </motion.div>
 
