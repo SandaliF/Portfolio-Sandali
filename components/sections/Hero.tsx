@@ -130,7 +130,7 @@ export default function Hero() {
               transition={{ duration: 0.6, delay: 0.5 }}
               className="text-2xl sm:text-3xl md:text-4xl font-semibold mb-6 h-12 sm:h-14 md:h-16 flex items-center justify-center"
             >
-              <span className="text-gray-700 dark:text-gray-300">I'm a </span>
+              <span className="text-gray-700 dark:text-gray-300">I&apos;m a </span>
               <span className="gradient-text ml-2 border-r-2 border-primary-600 dark:border-primary-400 animate-pulse">
                 {displayText}
               </span>
