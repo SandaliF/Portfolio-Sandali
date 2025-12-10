@@ -77,12 +77,13 @@ export default function About() {
             </div>
 
             <motion.a
-              href="#contact"
+              href="/CV/Sandali Fernando.pdf"
+              download
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="inline-block mt-6 px-6 py-3 bg-primary-600 text-white rounded-lg font-semibold hover:bg-primary-700 transition-colors"
             >
-              Let's Connect
+              Download CV
             </motion.a>
           </motion.div>
         </div>
