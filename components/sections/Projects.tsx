@@ -61,7 +61,7 @@ export default function Projects() {
                       <FaGithub size={24} />
                     </motion.a>
                   )}
-                  {project.liveUrl && (
+                  {/* {project.liveUrl && (
                     <motion.a
                       href={project.liveUrl}
                       target="_blank"
@@ -72,8 +72,8 @@ export default function Projects() {
                       aria-label="Live Demo"
                     >
                       <FaExternalLinkAlt size={24} />
-                    </motion.a>
-                  )}
+                    </motion.a> */}
+                  {/* )} */}
                 </div>
               </div>
 
@@ -116,7 +116,7 @@ export default function Projects() {
                       <span>Code</span>
                     </a>
                   )}
-                  {project.liveUrl && (
+                  {/* {project.liveUrl && (
                     <a
                       href={project.liveUrl}
                       target="_blank"
@@ -126,7 +126,7 @@ export default function Projects() {
                       <FaExternalLinkAlt />
                       <span>Live Demo</span>
                     </a>
-                  )}
+                  )} */}
                 </div>
               </div>
             </motion.div>

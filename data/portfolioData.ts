@@ -144,7 +144,7 @@ export const projects = [
     description: 'Developed the frontend for RoadResQ, a mobile-first roadside assistance platform that helps stranded drivers locate nearby mechanics in real time. The interface enables location-based mechanic discovery, ETA displays, and seamless call/SMS integration, providing a fast and reliable user experience even in low-connectivity environments.',
     technologies: ['Flutter', 'Firebase'],
     githubUrl: 'https://github.com/yourusername/expense-tracker',
-    liveUrl: null, // Mobile app - no live URL
+    // liveUrl: '', // Mobile app - no live URL
     image: '/images/project2.webp',
   },
   
@@ -155,7 +155,7 @@ export const projects = [
     description: 'Developed the frontend of a Learning Management System, enabling user-friendly course management, student interactions, and seamless navigation.',
     technologies: ['NextJS', 'typesricpt'],
     githubUrl: 'https://github.com/SandaliF/lms-frontend.git',
-    // liveUrl: ',
+    // liveUrl: '',
     image: '/images/project3.jpg',
   },
   {
@@ -175,7 +175,7 @@ export const projects = [
     description: ' The second year DBMS project designed as a software solution to specifically satisfy the needs of a HR Department of a multinational company.',
     technologies: ['ReactJS', 'MySQL', 'NodeJS'],
     githubUrl: 'https://github.com/yourusername/ml-deployment',
-    // liveUrl: 'https://your-ml-app.herokuapp.com',
+    // liveUrl: '',
     image: '/images/project5.jpg',
   },
   {
@@ -185,6 +185,7 @@ export const projects = [
     description: 'An interpreter for the functional programming language. RPAL consists of a lexical analyzer, parser and a CSE machine. The interpreter can execute a given RPAL program by constructing the abstract syntax tree, standardizing the AST and evaluating the program to get the output.',
     technologies: ['Java'],
     githubUrl: 'https://github.com/ThiliT/RPAL-interpreter.git',
+    // liveUrl: '',
     image: '/images/project6.png',
   },
  
